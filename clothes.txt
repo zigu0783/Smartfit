@@ -1,0 +1,44 @@
+# gender,weather,occasion,mood,recommendation
+
+# ---- Male ----
+male,sunny,casual,happy,White T-shirt + Jeans + Sneakers
+male,sunny,formal,confident,Light Suit + Tie + Leather Shoes
+male,sunny,date,relaxed,Linen Shirt + Chino Pants + Loafers
+male,sunny,party,energetic,Printed Shirt + Shorts + Canvas Shoes
+
+male,rainy,casual,calm,Hoodie + Joggers + Waterproof Sneakers
+male,rainy,formal,confident,Dark Suit + Raincoat + Oxford Shoes
+male,rainy,date,happy,Trench Coat + Shirt + Slim Pants
+male,rainy,party,energetic,Windbreaker + Jeans + Boots
+
+male,cold,casual,happy,Puffer Jacket + Jeans + Running Shoes
+male,cold,formal,calm,Wool Coat + Turtleneck + Dress Shoes
+male,cold,date,relaxed,Cardigan + Scarf + Casual Pants
+male,cold,party,energetic,Bomber Jacket + Denim + Boots
+
+male,cloudy,casual,relaxed,Long Sleeve Tee + Jeans + Sneakers
+male,cloudy,formal,confident,Blazer + Shirt + Chinos
+male,cloudy,date,happy,Denim Jacket + Hoodie + Casual Pants
+male,cloudy,party,energetic,Leather Jacket + Black Jeans + Boots
+
+# ---- Female ----
+female,sunny,casual,happy,Floral Dress + Sandals + Sunglasses
+female,sunny,formal,confident,Blouse + Skirt + Heels
+female,sunny,date,relaxed,Off-shoulder Top + Midi Skirt + Flats
+female,sunny,party,energetic,Sequin Dress + Heels + Clutch
+
+female,rainy,casual,calm,Light Jacket + Jeans + Waterproof Boots
+female,rainy,formal,confident,Trench Coat + Dress + Heels
+female,rainy,date,happy,Sweater + Skirt + Boots
+female,rainy,party,energetic,Shiny Blouse + Pants + Ankle Boots
+
+female,cold,casual,happy,Sweater + Jeans + Warm Boots
+female,cold,formal,calm,Wool Coat + Dress + Scarf
+female,cold,date,relaxed,Knit Top + Skirt + Tights
+female,cold,party,energetic,Coat + Sequin Dress + Heeled Boots
+
+female,cloudy,casual,relaxed,T-shirt + Long Pants + Sneakers
+female,cloudy,formal,confident,Blazer + Blouse + Trousers
+female,cloudy,date,happy,Trench Coat + Midi Dress + Flats
+female,cloudy,party,energetic,Leather Jacket + Jeans + Heels
+

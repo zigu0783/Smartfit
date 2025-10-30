@@ -1,0 +1,2 @@
+male,rainy,formal,calm,Wool Coat + Turtleneck + Dress Shoes
+female,sunny,formal,happy,Floral Dress + Sandals + Sunglasses
